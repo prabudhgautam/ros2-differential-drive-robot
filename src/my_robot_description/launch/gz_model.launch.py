@@ -48,7 +48,7 @@ def generate_launch_description():
         )
 
     #used to control robot from ros2
-    bridge_params = os.path.join(get_package_share_directory(name_of_package),'parameters','bridge_parameters.yaml')
+    bridge_params = os.path.join(get_package_share_directory(name_of_package),'parameters','parameters_bridge.yaml')
 
     start_gazebo_ros_bridge_cmd = Node(
         package='ros_gz_bridge',
