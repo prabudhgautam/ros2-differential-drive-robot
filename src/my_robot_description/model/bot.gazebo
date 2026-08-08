@@ -31,7 +31,7 @@
   <!-- wheel_torque parameter can be controlled by setting effort limits on each joint -->
 
   <gazebo>
-    <plugin filename="gz-sim-drive-system" name="gz::sim::systems::DiffDrive">
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
 
       <!-- wheels -->
       <right_joint>wheel_R_joint</right_joint>
@@ -39,7 +39,7 @@
 
       <!-- kinematic parameters -->
       <wheel_separation>${2*s4}</wheel_separation>
-      <wheel_radius>${2*r}</wheel_radius>
+      <wheel_radius>${r}</wheel_radius>
 
       <!-- limits -->
       <max_linear_acceleration>10</max_linear_acceleration>
